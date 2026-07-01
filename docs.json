@@ -31,7 +31,20 @@
           "icon": "newspaper"
         }
       ]
-    }
+    },
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Content Structure",
+        "pages": []
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
