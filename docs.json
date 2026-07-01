@@ -41,8 +41,10 @@
         ]
       },
       {
-        "group": "Content Structure",
-        "pages": []
+        "group": "Content Management",
+        "pages": [
+          "categories-and-slugs"
+        ]
       }
     ]
   },
