@@ -1,3 +1,136 @@
 ---
 title: "Categories & Slugs"
 ---
+
+## Overview
+
+Categories and slugs work together to structure your content and generate friendly URLs across the platform.
+
+<CardGroup cols={2}>
+  <Card title="Category" icon="folder">
+    Groups related content into logical sections for easier navigation and management.
+  </Card>
+
+  <Card title="Slug" icon="link">
+    A URL-friendly identifier that creates clean, unique web addresses for pages and categories.
+  </Card>
+</CardGroup>
+
+## Categories
+
+A **category** organizes pages, products, articles, or menu items into logical groups. Categories improve navigation and make content easier to manage at scale.
+
+### Examples
+
+| Category | Description |
+| --- | --- |
+| Restaurant Menu | Food and beverage sections |
+| Blog | Articles and news |
+| Products | Catalog items |
+
+### Create a category
+
+<Steps>
+  <Step title="Open the dashboard">
+    Log in and access your workspace.
+  </Step>
+  <Step title="Navigate to Categories">
+    Find the **Categories** section in the sidebar.
+  </Step>
+  <Step title="Select Create Category">
+    Click the **Create Category** button.
+  </Step>
+  <Step title="Fill in the details">
+    Enter a **Name** and an optional **Description**.
+  </Step>
+  <Step title="Save changes">
+    Confirm to publish the new category.
+  </Step>
+</Steps>
+
+### Best practices
+
+<AccordionGroup>
+  <Accordion title="Keep names short and descriptive" icon="text-size">
+    Concise names are easier to scan and remember.
+  </Accordion>
+
+  <Accordion title="Avoid duplicate category names" icon="copy">
+    Duplicates cause confusion and slug conflicts.
+  </Accordion>
+
+  <Accordion title="Group similar content together" icon="layer-group">
+    Related items belong under the same category for a cleaner structure.
+  </Accordion>
+
+  <Accordion title="Use consistent naming conventions" icon="list-check">
+    Stick to a pattern across all categories for predictability.
+  </Accordion>
+</AccordionGroup>
+
+## Slugs
+
+A **slug** is a URL-friendly version of a category or page name. It appears in the web address and helps create clean, readable URLs.
+
+### Format
+
+```text
+/{slug}
+```
+
+### Examples
+
+| Name | Generated slug |
+| --- | --- |
+| Main Menu | `main-menu` |
+| Breakfast Specials | `breakfast-specials` |
+| Summer Collection 2026 | `summer-collection-2026` |
+
+### Slug rules
+
+- Uses lowercase characters
+- Spaces become hyphens (`-`)
+- Special characters are removed
+- Must be unique within the same scope
+
+### Valid vs. invalid
+
+<CardGroup cols={2}>
+  <Card title="Valid" color="#16a34a" icon="circle-check">
+    - `restaurant-menu`
+    - `coffee`
+    - `summer-sale`
+  </Card>
+
+  <Card title="Invalid" color="#dc2626" icon="circle-xmark">
+    - `Restaurant Menu`
+    - `menu!`
+    - `summer collection`
+  </Card>
+</CardGroup>
+
+## Category \+ slug relationship
+
+Each category has its own slug, which forms the URL path used to access it.
+
+<CodeGroup>
+
+```text Category
+Breakfast
+```
+
+```text Slug
+breakfast
+```
+
+```text Generated URL
+https://example.com/category/breakfast
+```
+
+</CodeGroup>
+
+## Recommendations
+
+<Tip>
+  Do not change slugs after publishing unless absolutely necessary — existing links may break.
+</Tip>
