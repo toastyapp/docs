@@ -45,6 +45,12 @@
         "pages": [
           "categories-and-slugs"
         ]
+      },
+      {
+        "group": "Discounts",
+        "pages": [
+          "discounts"
+        ]
       }
     ]
   },
