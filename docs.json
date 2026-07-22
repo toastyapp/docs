@@ -16,6 +16,26 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "Content Management",
+        "pages": [
+          "categories-and-slugs"
+        ]
+      },
+      {
+        "group": "Discounts",
+        "pages": [
+          "discounts"
+        ]
+      },
+      "discounts-1",
+      {
+        "group": "Getting Started",
+        "pages": [
+          "index",
+          "quickstart"
+        ]
       }
     ],
     "global": {
@@ -31,28 +51,7 @@
           "icon": "newspaper"
         }
       ]
-    },
-    "groups": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      },
-      {
-        "group": "Content Management",
-        "pages": [
-          "categories-and-slugs"
-        ]
-      },
-      {
-        "group": "Discounts",
-        "pages": [
-          "discounts"
-        ]
-      }
-    ]
+    }
   },
   "logo": {
     "light": "/logo/light.svg",
